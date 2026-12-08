@@ -28,7 +28,7 @@
 
 *Стек: Go, `net/http`, `context`, `sync`, PostgreSQL, Redis, gRPC, Protobuf, Swagger, Docker, Kubernetes*
 
-*Репозиторий:* `https://github.com/InSleepMode/VK-SPbU-BackendCourse`
+*Репозиторий:* `[https://github.com/InSleepMode/VK-SPbU-BackendCourse]`
 
 * Спроектирован и реализован сервис каталога фильмов с параллельной поддержкой HTTP (REST + Swagger UI) и gRPC API.
 * Разработана консольная утилита для параллельной загрузки данных с внешнего HTTP API по паттерну **Worker Pool** с настройкой числа воркеров и индивидуальных таймаутов запросов.
