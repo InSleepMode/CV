@@ -29,7 +29,7 @@
 *Стек: Go, Gin, PostgreSQL (`pgxpool`), REST API, JWT, Docker, Docker Compose, Linux (Yandex Cloud), Bash*
 
 * Спроектированы и реализованы два микросервиса на Go — каталога (`catalog-service`) и корзины/заказов (`order-service`) — в составе командного полиглотного проекта с 5 изолированными базами данных PostgreSQL.
-* Выстроена чистая слоистая архитектура (`handler` → `service` → `repository`) с передачей контекста и структурированным логированием (`uber-go/zap`).
+* Выстроена чистая слоистая архитектура (`handler` - `service` - `repository`) с передачей контекста и структурированным логированием (`uber-go/zap`).
 * Реализована бизнес-логика оформления заказов: атомарный `Checkout` в SQL-транзакции с гарантированным откатом при пустой корзине (`Rollback`), синхронная проверка актуального наличия товара (`is_available`) в `catalog-service` при добавлении в корзину и интеграция с сервисом расчёта промокодов (`promo-service`).
 * Обеспечена защита от SQL-инъекций за счёт параметризованных запросов в `pgxpool`; настроена работа с доверенным заголовком `X-User-Id` после валидации JWT на API Gateway и проведено тестирование стенда на подмену токенов и заголовков.
 * Развёрнута продакшен-версия приложения на облачной ВМ в Yandex Cloud;
@@ -38,7 +38,7 @@
 
 *Стек: Go, `net/http`, `context`, `sync`, PostgreSQL, Redis, gRPC, Protobuf, Swagger, Docker, Kubernetes*
 
-*Репозиторий:* `[https://github.com/InSleepMode/VK-SPbU-BackendCourse](https://github.com/InSleepMode/VK-SPbU-BackendCourse)`
+*Репозиторий:* `https://github.com/InSleepMode/VK-SPbU-BackendCourse`
 
 * Спроектирован и реализован сервис каталога фильмов с параллельной поддержкой HTTP (REST + Swagger UI) и gRPC API.
 * Разработана консольная утилита для параллельной загрузки данных с внешнего HTTP API по паттерну **Worker Pool** с настройкой числа воркеров и индивидуальных таймаутов запросов.
